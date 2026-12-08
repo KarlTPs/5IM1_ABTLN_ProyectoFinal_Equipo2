@@ -1,0 +1,157 @@
+{
+  "metricas_test": {
+    "scratch_base": {
+      "bleu": 6.72059048480817,
+      "chrf": 26.552812179168477,
+      "precision": 0.28525222367357095,
+      "recall": 0.3183174845561186,
+      "f1": 0.30087914971788476,
+      "n": 1171
+    },
+    "scratch_bat": {
+      "bleu": 9.314330569936574,
+      "chrf": 30.61504005794194,
+      "precision": 0.3403779719569193,
+      "recall": 0.3487887832303741,
+      "f1": 0.3445320534796023,
+      "n": 1171
+    },
+    "ft_base": {
+      "bleu": 8.103757516989466,
+      "chrf": 32.41925408668476,
+      "precision": 0.2899092058384094,
+      "recall": 0.3501769972929826,
+      "f1": 0.317205822251564,
+      "n": 1171
+    },
+    "ft_bat": {
+      "bleu": 4.567457833693332,
+      "chrf": 23.578669374440178,
+      "precision": 0.1856205447764717,
+      "recall": 0.2729228847088221,
+      "f1": 0.22096094408541722,
+      "n": 1171
+    }
+  },
+  "tiempos": {
+    "scratch_base": {
+      "repeticiones": 3,
+      "tiempos_s": [
+        10.556,
+        9.84,
+        9.361
+      ],
+      "media_s": 9.919,
+      "desv_s": 0.602,
+      "ms_por_frase": 8.47,
+      "frases_por_s": 118.05
+    },
+    "scratch_bat": {
+      "repeticiones": 3,
+      "tiempos_s": [
+        9.982,
+        7.886,
+        7.701
+      ],
+      "media_s": 8.523,
+      "desv_s": 1.267,
+      "ms_por_frase": 7.28,
+      "frases_por_s": 137.39
+    },
+    "ft_base": {
+      "repeticiones": 3,
+      "tiempos_s": [
+        207.77,
+        208.714,
+        207.336
+      ],
+      "media_s": 207.94,
+      "desv_s": 0.705,
+      "ms_por_frase": 177.57,
+      "frases_por_s": 5.63
+    },
+    "ft_bat": {
+      "repeticiones": 3,
+      "tiempos_s": [
+        228.296,
+        227.332,
+        226.778
+      ],
+      "media_s": 227.468,
+      "desv_s": 0.768,
+      "ms_por_frase": 194.25,
+      "frases_por_s": 5.15
+    }
+  },
+  "comparacion": [
+    {
+      "familia": "Transformer desde cero",
+      "bleu_base": 6.72059048480817,
+      "bleu_bat": 9.314330569936574,
+      "dif_bleu": 2.5937400851284043,
+      "abs_dif_bleu": 2.5937400851284043,
+      "chrf_base": 26.552812179168477,
+      "chrf_bat": 30.61504005794194,
+      "dif_chrf": 4.062227878773463,
+      "abs_dif_chrf": 4.062227878773463,
+      "f1_base": 0.30087914971788476,
+      "f1_bat": 0.3445320534796023,
+      "dif_f1": 0.04365290376171754,
+      "abs_dif_f1": 0.04365290376171754,
+      "tiempo_base_s": 9.919,
+      "tiempo_bat_s": 8.523,
+      "dif_tiempo_s": -1.3960000000000008,
+      "abs_dif_tiempo_s": 1.3960000000000008
+    },
+    {
+      "familia": "Fine-tuning NLLB-200",
+      "bleu_base": 8.103757516989466,
+      "bleu_bat": 4.567457833693332,
+      "dif_bleu": -3.536299683296134,
+      "abs_dif_bleu": 3.536299683296134,
+      "chrf_base": 32.41925408668476,
+      "chrf_bat": 23.578669374440178,
+      "dif_chrf": -8.840584712244581,
+      "abs_dif_chrf": 8.840584712244581,
+      "f1_base": 0.317205822251564,
+      "f1_bat": 0.22096094408541722,
+      "dif_f1": -0.0962448781661468,
+      "abs_dif_f1": 0.0962448781661468,
+      "tiempo_base_s": 207.94,
+      "tiempo_bat_s": 227.468,
+      "dif_tiempo_s": 19.52799999999999,
+      "abs_dif_tiempo_s": 19.52799999999999
+    }
+  ],
+  "validacion_exp2": {
+    "scratch": {
+      "mejores": [
+        {
+          "ejecucion": 1,
+          "semilla": 42,
+          "mejor_f1_val": 0.1502
+        }
+      ],
+      "n_ejecuciones": 1,
+      "media": 0.1502,
+      "desviacion_estandar": NaN
+    },
+    "ft": {
+      "mejores": [
+        {
+          "ejecucion": 1,
+          "semilla": 42,
+          "mejor_f1_val": 0.0757
+        }
+      ],
+      "n_ejecuciones": 1,
+      "media": 0.0757,
+      "desviacion_estandar": NaN
+    }
+  },
+  "firmas_sacrebleu": {
+    "sacrebleu": "2.6.0",
+    "bleu": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "chrf": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  }
+}

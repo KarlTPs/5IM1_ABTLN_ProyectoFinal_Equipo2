@@ -1,0 +1,16 @@
+familia,parámetro,original (base),seleccionada (BAT),cambió
+Transformer desde cero,d_model,256,256,False
+Transformer desde cero,n_heads,4,4,False
+Transformer desde cero,n_layers,3,3,False
+Transformer desde cero,ff_mult,4,4,False
+Transformer desde cero,dropout,0.1,0.06,True
+Transformer desde cero,lr,0.0005,0.0006169,True
+Transformer desde cero,label_smoothing,0.1,0.0863,True
+Transformer desde cero,batch_size,64,32,True
+Fine-tuning NLLB-200,lr,5e-05,1e-05,True
+Fine-tuning NLLB-200,weight_decay,0.01,0.0972,True
+Fine-tuning NLLB-200,warmup_ratio,0.1,0.183,True
+Fine-tuning NLLB-200,label_smoothing,0.1,0.2,True
+Fine-tuning NLLB-200,dropout,0.1,0.027,True
+Fine-tuning NLLB-200,batch_size,16,8,True
+Fine-tuning NLLB-200,freeze_embeddings,True,True,False

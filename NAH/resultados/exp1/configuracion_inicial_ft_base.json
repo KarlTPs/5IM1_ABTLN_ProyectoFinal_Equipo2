@@ -1,0 +1,43 @@
+{
+  "clave": "ft_base",
+  "tipo": "fine-tuning de NLLB-200 (600M)",
+  "hiperparametros": {
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.1,
+    "label_smoothing": 0.1,
+    "dropout": 0.1,
+    "batch_size": 16,
+    "freeze_embeddings": true
+  },
+  "semilla": 42,
+  "epocas_maximas": 3,
+  "paciencia": null,
+  "parametros_totales": 615073792,
+  "tokenizacion": {
+    "tokenizador": "facebook/nllb-200-distilled-600M",
+    "max_tokens": 64,
+    "etiqueta_destino": "quy_Latn"
+  },
+  "decodificacion": {
+    "metodo": "búsqueda por haz",
+    "num_beams": 4,
+    "batch_size": 16,
+    "max_new_tokens": 80
+  },
+  "datos": {
+    "limpieza": {
+      "crudo": 16145,
+      "sin_nulos_ni_vacios": 16062,
+      "sin_pares_duplicados": 15448,
+      "sin_fuentes_duplicadas": 15191,
+      "sin_copias_ni_sin_letras": 15113,
+      "tras_filtro_longitud": 13069
+    },
+    "train": 9225,
+    "val": 1146,
+    "test": 1171,
+    "huella_test": "2681f9fa955fed43"
+  },
+  "origen_modelo": "/content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/ft_base"
+}

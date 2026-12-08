@@ -1,0 +1,5 @@
+sistema (subconjunto común),bleu,chrf,precision,recall,f1,n
+Scratch base,6.0649,25.9053,0.2605,0.3049,0.2809,60.0
+Scratch + BAT,9.1856,31.1657,0.3188,0.34,0.3291,60.0
+Fine-tuning base,7.3365,32.227,0.2891,0.3413,0.313,60.0
+Fine-tuning + BAT,3.8217,25.233,0.2154,0.2949,0.2489,60.0

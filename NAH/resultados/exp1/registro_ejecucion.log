@@ -1,0 +1,31 @@
+2026-12-02 06:18:26 | === Experimento 1: línea base ===
+2026-12-02 06:18:26 | entorno | fecha: 2026-12-02T06:18:26
+2026-12-02 06:18:26 | entorno | python: 3.13.16
+2026-12-02 06:18:26 | entorno | plataforma: Linux-6.6.159+-x86_64-with-glibc2.39
+2026-12-02 06:18:26 | entorno | cpu: Intel(R) Xeon(R) CPU @ 2.00GHz
+2026-12-02 06:18:26 | entorno | nucleos_cpu: 2
+2026-12-02 06:18:26 | entorno | ram_gb: 12.7
+2026-12-02 06:18:26 | entorno | torch: 2.14.1+cu130
+2026-12-02 06:18:26 | entorno | hilos_torch: 1
+2026-12-02 06:18:26 | entorno | dispositivo: cuda
+2026-12-02 06:18:26 | entorno | cuda_disponible: True
+2026-12-02 06:18:26 | entorno | bf16_autocast: False
+2026-12-02 06:18:26 | entorno | precision_numerica: fp32 (bf16 solo en fine-tuning si la GPU lo permite)
+2026-12-02 06:18:26 | entorno | gpu: Tesla T4
+2026-12-02 06:18:26 | entorno | cuda: 13.0
+2026-12-02 06:18:26 | entorno | transformers: 5.22.1
+2026-12-02 06:18:26 | entorno | sacrebleu: 2.6.0
+2026-12-02 06:18:39 | modelo cargado | scratch_base | /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/scratch_base | parámetros: 6,554,624
+2026-12-02 06:19:45 | modelo cargado | ft_base | /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/ft_base | parámetros: 615,073,792
+2026-12-02 06:19:47 | datos | train=9225 val=1146 test=1171 | huella del test: 2681f9fa955fed43
+2026-12-02 06:19:55 | configuración inicial guardada | scratch_base | {'d_model': 256, 'n_heads': 4, 'n_layers': 3, 'ff_mult': 4, 'dropout': 0.1, 'lr': 0.0005, 'label_smoothing': 0.1, 'batch_size': 64}
+2026-12-02 06:19:55 | configuración inicial guardada | ft_base | {'lr': 5e-05, 'weight_decay': 0.01, 'warmup_ratio': 0.1, 'label_smoothing': 0.1, 'dropout': 0.1, 'batch_size': 16, 'freeze_embeddings': True}
+2026-12-02 06:20:13 | traducciones guardadas | scratch_base | 1171 líneas | traducciones_test_scratch_base.txt
+2026-12-02 06:23:30 | traducciones guardadas | ft_base | 1171 líneas | traducciones_test_ft_base.txt
+2026-12-02 06:24:20 | métricas | scratch_base | BLEU=6.72 chrF=26.55 P=0.2853 R=0.3183 F1=0.3009
+2026-12-02 06:24:20 | métricas | ft_base | BLEU=8.10 chrF=32.42 P=0.2899 R=0.3502 F1=0.3172
+2026-12-02 06:24:20 | firmas sacrebleu | {'sacrebleu': '2.6.0', 'bleu': 'nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0', 'chrf': 'nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0'}
+2026-12-02 06:24:24 | configuración de tiempo | {'repeticiones': 3, 'calentamiento_frases': 32, 'frases_medidas': 1171, 'dispositivo': 'cuda', 'gpu': 'Tesla T4', 'decodificacion': {'scratch_base': {'metodo': 'voraz (greedy)', 'num_beams': 1, 'batch_size': 64}, 'ft_base': {'metodo': 'búsqueda por haz', 'num_beams': 4, 'batch_size': 16, 'max_new_tokens': 80}}}
+2026-12-02 06:24:52 | tiempo | scratch_base | {'repeticiones': 3, 'tiempos_s': [8.979, 9.272, 9.254], 'media_s': 9.168, 'desv_s': 0.164, 'ms_por_frase': 7.83, 'frases_por_s': 127.72}
+2026-12-02 06:34:51 | tiempo | ft_base | {'repeticiones': 3, 'tiempos_s': [197.763, 197.534, 198.72], 'media_s': 198.006, 'desv_s': 0.629, 'ms_por_frase': 169.09, 'frases_por_s': 5.91}
+2026-12-02 06:34:51 | Experimento 1 terminado | archivos guardados en /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/resultados/exp1

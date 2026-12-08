@@ -1,0 +1,54 @@
+{
+  "scratch": {
+    "familia": "Transformer desde cero",
+    "ejecucion": 1,
+    "semilla": 42,
+    "solucion": "e1-s30",
+    "f1_val": 0.1502,
+    "configuracion": {
+      "batch_size": 32,
+      "d_model": 256,
+      "dropout": 0.06,
+      "ff_mult": 4,
+      "label_smoothing": 0.0863,
+      "lr": 0.0006169,
+      "n_heads": 4,
+      "n_layers": 3
+    },
+    "configuracion_base": {
+      "d_model": 256,
+      "n_heads": 4,
+      "n_layers": 3,
+      "ff_mult": 4,
+      "dropout": 0.1,
+      "lr": 0.0005,
+      "label_smoothing": 0.1,
+      "batch_size": 64
+    }
+  },
+  "ft": {
+    "familia": "Fine-tuning NLLB-200",
+    "ejecucion": 1,
+    "semilla": 42,
+    "solucion": "e1-s16",
+    "f1_val": 0.0757,
+    "configuracion": {
+      "batch_size": 8,
+      "dropout": 0.027,
+      "freeze_embeddings": true,
+      "label_smoothing": 0.2,
+      "lr": 1e-05,
+      "warmup_ratio": 0.183,
+      "weight_decay": 0.0972
+    },
+    "configuracion_base": {
+      "lr": 5e-05,
+      "weight_decay": 0.01,
+      "warmup_ratio": 0.1,
+      "label_smoothing": 0.1,
+      "dropout": 0.1,
+      "batch_size": 16,
+      "freeze_embeddings": true
+    }
+  }
+}

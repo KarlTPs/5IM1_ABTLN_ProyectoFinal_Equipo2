@@ -1,0 +1,18 @@
+{
+  "fecha": "2026-12-08T03:54:39",
+  "python": "3.13.16",
+  "plataforma": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+  "nucleos_cpu": 2,
+  "ram_gb": 12.7,
+  "torch": "2.14.1+cu130",
+  "hilos_torch": 1,
+  "dispositivo": "cuda",
+  "cuda_disponible": true,
+  "bf16_autocast": false,
+  "precision_numerica": "fp32 (bf16 solo en fine-tuning si la GPU lo permite)",
+  "gpu": "Tesla T4",
+  "cuda": "13.0",
+  "transformers": "5.24.1",
+  "sacrebleu": "2.6.0"
+}

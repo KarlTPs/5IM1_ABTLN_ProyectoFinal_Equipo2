@@ -1,0 +1,26 @@
+{
+  "scratch": {
+    "mejores_por_ejecucion": [
+      {
+        "ejecucion": 1,
+        "semilla": 42,
+        "mejor_f1_val": 0.1502
+      }
+    ],
+    "n_ejecuciones": 1,
+    "media": 0.1502,
+    "desviacion_estandar": NaN
+  },
+  "ft": {
+    "mejores_por_ejecucion": [
+      {
+        "ejecucion": 1,
+        "semilla": 42,
+        "mejor_f1_val": 0.0757
+      }
+    ],
+    "n_ejecuciones": 1,
+    "media": 0.0757,
+    "desviacion_estandar": NaN
+  }
+}

@@ -1,0 +1,32 @@
+2026-12-02 06:54:42 | entorno | fecha: 2026-12-02T06:54:42
+2026-12-02 06:54:42 | entorno | python: 3.13.16
+2026-12-02 06:54:42 | entorno | plataforma: Linux-6.6.159+-x86_64-with-glibc2.39
+2026-12-02 06:54:42 | entorno | cpu: Intel(R) Xeon(R) CPU @ 2.00GHz
+2026-12-02 06:54:42 | entorno | nucleos_cpu: 2
+2026-12-02 06:54:42 | entorno | ram_gb: 12.7
+2026-12-02 06:54:42 | entorno | torch: 2.14.1+cu130
+2026-12-02 06:54:42 | entorno | hilos_torch: 1
+2026-12-02 06:54:42 | entorno | dispositivo: cuda
+2026-12-02 06:54:42 | entorno | cuda_disponible: True
+2026-12-02 06:54:42 | entorno | bf16_autocast: False
+2026-12-02 06:54:42 | entorno | precision_numerica: fp32 (bf16 solo en fine-tuning si la GPU lo permite)
+2026-12-02 06:54:42 | entorno | gpu: Tesla T4
+2026-12-02 06:54:42 | entorno | cuda: 13.0
+2026-12-02 06:54:42 | entorno | transformers: 5.22.1
+2026-12-02 06:54:42 | entorno | sacrebleu: 2.6.0
+2026-12-02 06:56:57 | modelo cargado | scratch_base | /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/scratch_base | parámetros: 6,554,624
+2026-12-02 06:56:57 | modelo cargado | scratch_bat | /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/scratch_bat | parámetros: 6,554,624
+2026-12-02 06:56:57 | modelo cargado | ft_base | /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/ft_base | parámetros: 615,073,792
+2026-12-02 06:56:57 | modelo cargado | ft_bat | /content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/ft_bat | parámetros: 615,073,792
+2026-12-02 06:57:00 | datos | test=1171 frases
+2026-12-02 06:57:00 | configuración seleccionada | scratch | coincide con la ejecución 1 del Exp. 2: True
+2026-12-02 06:57:00 | configuración seleccionada | ft | coincide con la ejecución 1 del Exp. 2: True
+2026-12-02 07:04:51 | repetición 1/3 terminada
+2026-12-02 07:12:25 | repetición 2/3 terminada
+2026-12-02 07:19:56 | repetición 3/3 terminada
+2026-12-02 07:19:56 | tiempo | scratch_base | {'repeticiones': 3, 'tiempos_s': [10.556, 9.84, 9.361], 'media_s': 9.919, 'desv_s': 0.602, 'ms_por_frase': 8.47, 'frases_por_s': 118.05}
+2026-12-02 07:19:56 | tiempo | scratch_bat | {'repeticiones': 3, 'tiempos_s': [9.982, 7.886, 7.701], 'media_s': 8.523, 'desv_s': 1.267, 'ms_por_frase': 7.28, 'frases_por_s': 137.39}
+2026-12-02 07:19:56 | tiempo | ft_base | {'repeticiones': 3, 'tiempos_s': [207.77, 208.714, 207.336], 'media_s': 207.94, 'desv_s': 0.705, 'ms_por_frase': 177.57, 'frases_por_s': 5.63}
+2026-12-02 07:19:56 | tiempo | ft_bat | {'repeticiones': 3, 'tiempos_s': [228.296, 227.332, 226.778], 'media_s': 227.468, 'desv_s': 0.768, 'ms_por_frase': 194.25, 'frases_por_s': 5.15}
+2026-12-02 07:19:58 | firmas sacrebleu | {'sacrebleu': '2.6.0', 'bleu': 'nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0', 'chrf': 'nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0'}
+2026-12-02 07:19:59 | Experimentos 3, 4 y 5 terminados

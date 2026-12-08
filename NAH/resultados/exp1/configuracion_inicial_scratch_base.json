@@ -1,0 +1,43 @@
+{
+  "clave": "scratch_base",
+  "tipo": "Transformer desde cero",
+  "hiperparametros": {
+    "d_model": 256,
+    "n_heads": 4,
+    "n_layers": 3,
+    "ff_mult": 4,
+    "dropout": 0.1,
+    "lr": 0.0005,
+    "label_smoothing": 0.1,
+    "batch_size": 64
+  },
+  "semilla": 42,
+  "epocas_maximas": 15,
+  "paciencia": 3,
+  "parametros_totales": 6554624,
+  "tokenizacion": {
+    "tipo": "SentencePiece BPE entrenado desde cero",
+    "vocabulario": 4000,
+    "max_tokens": 64
+  },
+  "decodificacion": {
+    "metodo": "voraz (greedy)",
+    "num_beams": 1,
+    "batch_size": 64
+  },
+  "datos": {
+    "limpieza": {
+      "crudo": 16145,
+      "sin_nulos_ni_vacios": 16062,
+      "sin_pares_duplicados": 15448,
+      "sin_fuentes_duplicadas": 15191,
+      "sin_copias_ni_sin_letras": 15113,
+      "tras_filtro_longitud": 13069
+    },
+    "train": 9225,
+    "val": 1146,
+    "test": 1171,
+    "huella_test": "2681f9fa955fed43"
+  },
+  "origen_modelo": "/content/drive/MyDrive/5IM1_ABTLN_Modelos/NAH/_modelos_extraidos/scratch_base"
+}
