@@ -1,0 +1,24 @@
+{"ts": "2026-11-29T19:49:54", "evento": "exp1_entrenamiento_inicio", "familia": "scratch", "hp": {"d_model": 256, "n_layers": 3, "n_heads": 4, "ff_mult": 4, "dropout": 0.1, "label_smoothing": 0.1, "batch_size": 64, "lr": 0.0005}}
+{"ts": "2026-11-29T20:51:53", "evento": "exp1_entrenamiento_fin", "segundos_sesion": 3719.1}
+{"ts": "2026-11-29T20:51:57", "evento": "exp1_inferencia_inicio", "n": 2000, "computacional": {"gpu": "Tesla T4", "python": "3.13.16", "torch": "2.14.1+cu130", "cuda": "13.0", "transformers": "5.22.1", "sacrebleu": "2.6.0", "precision_fp16": true, "batch_size_inferencia": 24, "beam_inferencia": 1, "familia": "scratch", "modelo_preentrenado": null}}
+{"ts": "2026-11-29T20:52:30", "evento": "exp1_inferencia_fin", "segundos": {"es_sv": 17.313727251999808, "sv_es": 15.573328823000338}}
+{"ts": "2026-11-29T20:52:35", "evento": "exp2_inicio", "familia": "scratch", "bats": 6, "iteraciones": 10, "semillas": [42, 123, 2024], "n_val": 300}
+{"ts": "2026-11-29T21:26:57", "evento": "exp2_ejecucion_fin", "ejecucion": 1, "semilla": 42, "mejor_chrF_val": 11.117}
+{"ts": "2026-11-29T22:10:44", "evento": "exp2_ejecucion_fin", "ejecucion": 2, "semilla": 123, "mejor_chrF_val": 12.009}
+{"ts": "2026-11-29T22:50:44", "evento": "exp2_ejecucion_fin", "ejecucion": 3, "semilla": 2024, "mejor_chrF_val": 7.6278}
+{"ts": "2026-11-29T22:50:44", "evento": "exp2_fin", "hp_optimo": {"d_model": 384, "n_layers": 4, "n_heads": 4, "ff_mult": 4, "dropout": 0.0625, "label_smoothing": 0.1476, "batch_size": 128, "lr": 0.0012}, "chrF_val": 12.009}
+{"ts": "2026-11-29T22:50:45", "evento": "exp2_entrenamiento_final_inicio", "hp": {"d_model": 384, "n_layers": 4, "n_heads": 4, "ff_mult": 4, "dropout": 0.0625, "label_smoothing": 0.1476, "batch_size": 128, "lr": 0.0012}}
+{"ts": "2026-11-30T00:10:20", "evento": "exp2_entrenamiento_final_fin", "segundos_sesion": 4775.0}
+{"ts": "2026-11-30T00:10:23", "evento": "exp3_inicio", "n": 2000}
+{"ts": "2026-11-30T00:11:09", "evento": "exp3_fin", "segundos": {"es_sv": 19.6017122580015, "sv_es": 25.69153661299788}}
+{"ts": "2026-11-30T00:11:39", "evento": "exp5_externo_no_disponible", "error": "RuntimeError('El traductor externo falló en la oración 0 tras 3 intentos.')"}
+{"ts": "2026-12-02T08:10:55", "evento": "exp1_entrenamiento_inicio", "familia": "scratch", "hp": {"d_model": 256, "n_layers": 3, "n_heads": 4, "ff_mult": 4, "dropout": 0.1, "label_smoothing": 0.1, "batch_size": 64, "lr": 0.0005}}
+{"ts": "2026-12-02T08:11:10", "evento": "exp1_entrenamiento_fin", "segundos_sesion": 15.8}
+{"ts": "2026-12-02T08:11:21", "evento": "exp2_inicio", "familia": "scratch", "bats": 6, "iteraciones": 10, "semillas": [42, 123, 2024], "n_val": 300}
+{"ts": "2026-12-02T08:11:24", "evento": "exp2_fin", "hp_optimo": {"d_model": 384, "n_layers": 4, "n_heads": 4, "ff_mult": 4, "dropout": 0.0625, "label_smoothing": 0.1476, "batch_size": 128, "lr": 0.0012}, "chrF_val": 12.009}
+{"ts": "2026-12-02T08:11:27", "evento": "exp2_entrenamiento_final_inicio", "hp": {"d_model": 384, "n_layers": 4, "n_heads": 4, "ff_mult": 4, "dropout": 0.0625, "label_smoothing": 0.1476, "batch_size": 128, "lr": 0.0012}}
+{"ts": "2026-12-02T08:11:35", "evento": "exp2_entrenamiento_final_fin", "segundos_sesion": 8.4}
+{"ts": "2026-12-02T09:00:20", "evento": "exp5_externo", "sistema": "Google Translate (deep-translator)", "fecha_consulta": "2026-12-02", "modo": "auto", "oraciones": 20, "nota": "Mismas oraciones y referencias que los modelos propios (primeras N de test)."}
+{"ts": "2026-12-02T09:08:22", "evento": "exp5_externo_no_disponible", "error": "OSError(\"Helsinki-NLP/opus-mt-es-sv is not a local folder and is not a valid model identifier listed on 'https://huggingface.co/models'\\nIf this is a private repository, make sure to pass a token having permission to this repo either by logging in with `hf auth login` or by passing `token=<your_token>`\")"}
+{"ts": "2026-12-02T09:10:01", "evento": "exp5_externo", "sistema": "Meta M2M100 (418M)", "fecha_consulta": "2026-12-02", "modo": "auto", "oraciones": 20, "nota": "Mismas oraciones y referencias que los modelos propios (primeras N de test)."}
+{"ts": "2026-12-02T10:49:48", "evento": "exp5_externo", "sistema": "Meta M2M100 (418M)", "fecha_consulta": "2026-12-02", "modo": "auto", "oraciones": 2000, "nota": "Mismas oraciones y referencias que los modelos propios (primeras N de test)."}

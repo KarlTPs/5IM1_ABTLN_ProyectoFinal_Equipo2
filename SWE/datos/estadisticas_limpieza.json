@@ -1,0 +1,31 @@
+{
+  "Europarl": {
+    "originales": 1826855,
+    "descartado_duplicado": 48412,
+    "descartado_longitud_palabras": 15937,
+    "descartado_razon_longitud": 9261,
+    "descartado_identicos": 9020,
+    "descartado_poco_alfabetico": 1763,
+    "descartado_idioma": 141,
+    "descartado_url": 61,
+    "descartado_vacio": 1,
+    "tras_limpieza": 1742259,
+    "descartado_muestreo": 1542259,
+    "finales": 200000
+  },
+  "OpenSubtitles": {
+    "originales": 16028440,
+    "descartado_duplicado": 5142601,
+    "descartado_razon_longitud": 658294,
+    "descartado_identicos": 99491,
+    "descartado_vacio": 2221,
+    "descartado_poco_alfabetico": 71824,
+    "descartado_musica": 5480,
+    "descartado_idioma": 3925,
+    "descartado_url": 19,
+    "descartado_longitud_palabras": 32,
+    "tras_limpieza": 10044553,
+    "descartado_muestreo": 9844553,
+    "finales": 200000
+  }
+}

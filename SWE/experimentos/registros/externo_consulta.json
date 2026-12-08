@@ -1,0 +1,7 @@
+{
+  "sistema": "Meta M2M100 (418M)",
+  "fecha_consulta": "2026-12-02",
+  "modo": "auto",
+  "oraciones": 2000,
+  "nota": "Mismas oraciones y referencias que los modelos propios (primeras N de test)."
+}

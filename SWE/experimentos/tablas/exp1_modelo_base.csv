@@ -1,0 +1,4 @@
+Modelo,Direccion,Oraciones,BLEU,chrF,Tiempo_s
+Base,es->sv,2000,20.06,48.7,17.31
+Base,sv->es,2000,23.48,49.78,15.57
+Base,GLOBAL,4000,21.92,49.26,32.89

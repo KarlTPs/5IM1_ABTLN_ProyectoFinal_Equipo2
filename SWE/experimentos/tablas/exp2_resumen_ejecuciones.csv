@@ -1,0 +1,4 @@
+ejecucion,semilla,mejor_chrF_val,mejor_objetivo,iteraciones,duracion_s,mejor_hp
+1,42,11.117,88.883,10,2133.4,"{""d_model"": 256, ""n_layers"": 3, ""n_heads"": 4, ""ff_mult"": 4, ""dropout"": 0.05, ""label_smoothing"": 0.1571, ""batch_size"": 128, ""lr"": 0.0024}"
+2,123,12.009,87.991,10,2726.5,"{""d_model"": 384, ""n_layers"": 4, ""n_heads"": 4, ""ff_mult"": 4, ""dropout"": 0.0625, ""label_smoothing"": 0.1476, ""batch_size"": 128, ""lr"": 0.0012}"
+3,2024,7.6278,92.3722,10,2399.4,"{""d_model"": 192, ""n_layers"": 2, ""n_heads"": 4, ""ff_mult"": 2, ""dropout"": 0.0875, ""label_smoothing"": 0.1209, ""batch_size"": 128, ""lr"": 0.002}"

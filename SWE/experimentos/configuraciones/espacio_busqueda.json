@@ -1,0 +1,70 @@
+[
+  {
+    "parametro": "lr_log10",
+    "tipo": "cont",
+    "rango": [
+      -4.0,
+      -2.6
+    ]
+  },
+  {
+    "parametro": "d_model",
+    "tipo": "cat",
+    "rango": [
+      128,
+      192,
+      256,
+      384
+    ]
+  },
+  {
+    "parametro": "n_layers",
+    "tipo": "int",
+    "rango": [
+      1,
+      4
+    ]
+  },
+  {
+    "parametro": "n_heads",
+    "tipo": "cat",
+    "rango": [
+      2,
+      4,
+      8
+    ]
+  },
+  {
+    "parametro": "ff_mult",
+    "tipo": "cat",
+    "rango": [
+      2,
+      4
+    ]
+  },
+  {
+    "parametro": "dropout",
+    "tipo": "cont",
+    "rango": [
+      0.05,
+      0.35
+    ]
+  },
+  {
+    "parametro": "label_smoothing",
+    "tipo": "cont",
+    "rango": [
+      0.0,
+      0.2
+    ]
+  },
+  {
+    "parametro": "batch_size",
+    "tipo": "cat",
+    "rango": [
+      32,
+      64,
+      128
+    ]
+  }
+]

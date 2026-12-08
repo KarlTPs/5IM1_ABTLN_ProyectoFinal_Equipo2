@@ -1,0 +1,19 @@
+{
+  "segundos": {
+    "es_sv": 17.313727251999808,
+    "sv_es": 15.573328823000338
+  },
+  "computacional": {
+    "gpu": "Tesla T4",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "transformers": "5.22.1",
+    "sacrebleu": "2.6.0",
+    "precision_fp16": true,
+    "batch_size_inferencia": 24,
+    "beam_inferencia": 1,
+    "familia": "scratch",
+    "modelo_preentrenado": null
+  }
+}

@@ -1,0 +1,10 @@
+Modelo,Direccion,Oraciones,BLEU,chrF,Tiempo_s
+Base,es->sv,2000,20.06,48.7,17.31
+Base,sv->es,2000,23.48,49.78,15.57
+Base,GLOBAL,4000,21.92,49.26,32.89
+Optimizada,es->sv,2000,22.58,51.3,19.6
+Optimizada,sv->es,2000,26.33,51.98,25.69
+Optimizada,GLOBAL,4000,24.62,51.65,45.29
+Meta M2M100 (418M),es->sv,2000,21.7,51.52,1003.87
+Meta M2M100 (418M),sv->es,2000,26.19,52.5,966.62
+Meta M2M100 (418M),GLOBAL,4000,24.23,52.03,1970.49

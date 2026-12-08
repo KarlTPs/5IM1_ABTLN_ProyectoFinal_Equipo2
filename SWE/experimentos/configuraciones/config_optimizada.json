@@ -1,0 +1,110 @@
+{
+  "familia": "scratch",
+  "hp": {
+    "d_model": 384,
+    "n_layers": 4,
+    "n_heads": 4,
+    "ff_mult": 4,
+    "dropout": 0.0625,
+    "label_smoothing": 0.1476,
+    "batch_size": 128,
+    "lr": 0.0012
+  },
+  "ejecucion": 2,
+  "semilla": 123,
+  "objetivo_val": 87.991,
+  "chrF_val": 12.009,
+  "espacio": [
+    {
+      "parametro": "lr_log10",
+      "tipo": "cont",
+      "rango": [
+        -4.0,
+        -2.6
+      ]
+    },
+    {
+      "parametro": "d_model",
+      "tipo": "cat",
+      "rango": [
+        128,
+        192,
+        256,
+        384
+      ]
+    },
+    {
+      "parametro": "n_layers",
+      "tipo": "int",
+      "rango": [
+        1,
+        4
+      ]
+    },
+    {
+      "parametro": "n_heads",
+      "tipo": "cat",
+      "rango": [
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "parametro": "ff_mult",
+      "tipo": "cat",
+      "rango": [
+        2,
+        4
+      ]
+    },
+    {
+      "parametro": "dropout",
+      "tipo": "cont",
+      "rango": [
+        0.05,
+        0.35
+      ]
+    },
+    {
+      "parametro": "label_smoothing",
+      "tipo": "cont",
+      "rango": [
+        0.0,
+        0.2
+      ]
+    },
+    {
+      "parametro": "batch_size",
+      "tipo": "cat",
+      "rango": [
+        32,
+        64,
+        128
+      ]
+    }
+  ],
+  "presupuesto": {
+    "murcielagos": 6,
+    "iteraciones": 10,
+    "semillas": [
+      42,
+      123,
+      2024
+    ],
+    "n_val_pares": 300,
+    "pasos_entrenamiento_corto": 350,
+    "terminacion": "presupuesto fijo de iteraciones"
+  },
+  "bat": {
+    "fmin": 0.0,
+    "fmax": 2.0,
+    "alpha": 0.9,
+    "gamma": 0.9,
+    "paseo_local": 0.1
+  },
+  "objetivo": "f(x) = 100 - chrF(x) sobre validación, tras un entrenamiento corto",
+  "decodificacion": {
+    "beam": 1
+  }
+}

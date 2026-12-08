@@ -1,0 +1,34 @@
+{
+  "familia": "scratch",
+  "descripcion": "Base (hiperparámetros fijos)",
+  "checkpoint": "/content/drive/MyDrive/traductor_es_sv/checkpoints/exp_scratch_base/best.pt",
+  "hp_entrenamiento": {
+    "d_model": 256,
+    "n_layers": 3,
+    "n_heads": 4,
+    "ff_mult": 4,
+    "dropout": 0.1,
+    "label_smoothing": 0.1,
+    "batch_size": 64,
+    "lr": 0.0005
+  },
+  "decodificacion": {
+    "beam": 1
+  },
+  "semilla": 42,
+  "n_test": 2000,
+  "segundos_entrenamiento_sesion": 15.8,
+  "computacional": {
+    "gpu": "Tesla T4",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "transformers": "5.22.1",
+    "sacrebleu": "2.6.0",
+    "precision_fp16": true,
+    "batch_size_inferencia": 24,
+    "beam_inferencia": 1,
+    "familia": "scratch",
+    "modelo_preentrenado": null
+  }
+}
