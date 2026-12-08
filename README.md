@@ -1,3 +1,7 @@
+Cualquier archivo que fue demasiado grande (principalmente los modelos entrenados), se podrán encontrar en las siguientes carpetas de Drive:
+Nahuatl -> https://drive.google.com/drive/folders/1bqq7C7mHiMlD3ByYZts1CUCXRsXSWA4j?usp=sharing
+Sueco -> https://drive.google.com/drive/folders/1E8fCcCGh6oeQ9GQoGWLmMQU9KeuCvRYc?usp=sharing
+
 # PARTE 1 NAHUATL
 
 # Traducción automática español → náhuatl con optimización por Algoritmo de Murciélagos
