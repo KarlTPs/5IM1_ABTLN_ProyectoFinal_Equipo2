@@ -4,6 +4,8 @@ Nahuatl -> https://drive.google.com/drive/folders/1bqq7C7mHiMlD3ByYZts1CUCXRsXSW
 
 Sueco -> https://drive.google.com/drive/folders/1E8fCcCGh6oeQ9GQoGWLmMQU9KeuCvRYc?usp=sharing
 
+Interfaz implementada -> https://drive.google.com/drive/folders/1MdBGzs-2RSJcGAk697IqdypbZdbmR-sr?usp=sharing
+
 # PARTE 1 NAHUATL
 
 # Traducción automática español → náhuatl con optimización por Algoritmo de Murciélagos
